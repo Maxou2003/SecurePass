@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Mots de Passe</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔐 SecurePass</h1>
+            <p class="subtitle">Gestionnaire de mots de passe</p>
+            <button class="lock-btn" id="lockBtn">🔒</button>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <input type="text" class="search-input" id="searchInput"
+                placeholder="🔍 Rechercher un site ou un compte...">
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <button class="btn-primary" id="addAccountBtn">
+                ➕ Ajouter
+            </button>
+            <button class="btn-secondary" id="generateBtn">
+                🎲 Générer
+            </button>
+        </div>
+
+        <!-- Passwords List -->
+        <div class="passwords-section" id="passwordsSection">
+            <div class="section-title">Comptes récents</div>
+
+            <!-- Password Items -->
+            <div class="password-item">
+                <div class="site-icon google">G</div>
+                <div class="password-info">
+                    <div class="site-name">Google</div>
+                    <div class="username">mon.email@gmail.com</div>
+                </div>
+                <div class="password-actions">
+                    <button class="action-btn copy" title="Copier">📋</button>
+                    <button class="action-btn edit" title="Modifier">✏️</button>
+                </div>
+                <div class="status-dot"></div>
+            </div>
+            <!-- 
+            <div class="password-item">
+                <div class="site-icon facebook">F</div>
+                <div class="password-info">
+                    <div class="site-name">Facebook</div>
+                    <div class="username">utilisateur123</div>
+                </div>
+                <div class="password-actions">
+                    <button class="action-btn copy" title="Copier">📋</button>
+                    <button class="action-btn edit" title="Modifier">✏️</button>
+                </div>
+                <div class="status-dot weak"></div>
+            </div>
+
+            <div class="password-item">
+                <div class="site-icon github">GH</div>
+                <div class="password-info">
+                    <div class="site-name">GitHub</div>
+                    <div class="username">dev.username</div>
+                </div>
+                <div class="password-actions">
+                    <button class="action-btn copy" title="Copier">📋</button>
+                    <button class="action-btn edit" title="Modifier">✏️</button>
+                </div>
+                <div class="status-dot"></div>
+            </div>
+
+            <div class="password-item">
+                <div class="site-icon amazon">A</div>
+                <div class="password-info">
+                    <div class="site-name">Amazon</div>
+                    <div class="username">client@email.fr</div>
+                </div>
+                <div class="password-actions">
+                    <button class="action-btn copy" title="Copier">📋</button>
+                    <button class="action-btn edit" title="Modifier">✏️</button>
+                </div>
+                <div class="status-dot compromised"></div>
+            </div>
+        -->
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <button class="footer-btn" id="settingsBtn">⚙️ Paramètres</button>
+            <div class="version">v1.0.0</div>
+            <button class="footer-btn" id="helpBtn">❓ Aide</button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

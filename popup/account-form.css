@@ -1,0 +1,85 @@
+/* Style général du formulaire */
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Styles des labels */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333333;
+    font-size: 14px;
+}
+
+/* Styles des inputs */
+form input[type="text"],
+form input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus {
+    border-color: #7c3aed;
+    /* violet */
+    box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+    outline: none;
+}
+
+/* Styles du bouton */
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #7c3aed;
+    /* violet */
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+form button:hover {
+    background-color: #5b21b6;
+    transform: translateY(-1px);
+}
+
+form button:active {
+    transform: translateY(1px);
+}
+
+/* Placeholder des inputs */
+form input::placeholder {
+    color: #9ca3af;
+    font-style: italic;
+}
+
+/* Optionnel : petites animations pour focus */
+form input:focus {
+    animation: focusAnimation 0.2s ease-in-out;
+}
+
+@keyframes focusAnimation {
+    from {
+        box-shadow: 0 0 0 0 rgba(124, 58, 237, 0);
+    }
+
+    to {
+        box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.2);
+    }
+}

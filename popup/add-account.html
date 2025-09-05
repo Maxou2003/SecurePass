@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Mots de Passe</title>
+    <link rel="stylesheet" href="popup.css">
+    <link rel="stylesheet" href="account-form.css">
+</head>
+
+<body>
+    <div class="popup-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔐 SecurePass</h1>
+            <p class="subtitle">Gestionnaire de mots de passe</p>
+            <button class="lock-btn" id="lockBtn">🔒</button>
+        </header>
+
+        <form id="accountForm">
+            <label for="site-name">Nom du site</label>
+            <input type="text" id="site-name" name="site-name" placeholder="Entrez le nom du site" required>
+
+            <label for="username">Nom d'utilisateur ou email</label>
+            <input type="text" id="username" name="username" placeholder="Entrez votre nom d'utilisateur/email"
+                required>
+
+            <label for="password">Mot de passe</label>
+            <input type="password" id="password" name="password" placeholder="Entrez votre mot de passe" required>
+
+            <label for"confirm-password">Confirmer le mot de passe</label>
+            <input type="password" id="confirm-password" name="confirm-password">
+
+            <label for="domain">Domaine</label>
+            <input type="text" id="domain" name="domain" placeholder="Entrez le domaine (ex: example.com)">
+
+            <button type="submit" id="saveAccountBtn">Enregistrer</button>
+        </form>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <button class="footer-btn" id="settingsBtn">⚙️ Paramètres</button>
+            <div class="version">v1.0.0</div>
+            <button class="footer-btn" id="helpBtn">❓ Aide</button>
+        </footer>
+    </div>
+
+    <script src="account-form.js"></script>
+
+</body>
+
+</html>
